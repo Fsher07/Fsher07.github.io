@@ -72,6 +72,35 @@ export const myProjects = [
       },
     ],
   },
+  {
+  id: 3,
+  title: "SetSec",
+  description:
+    "A hiring platform connecting production teams with actors and crew for film, TV, and digital media projects.",
+  subDescription: [
+    "Production teams can post open roles and discover talent for their projects.",
+    "Actors and crew can browse job listings and apply for roles.",
+    "Creative professionals can showcase their work through profiles, showreels, and audio samples.",
+  ],
+  href: "https://setsec.com/",
+  logo: "https://setsec.com/email/logo.png",
+  image: "https://setsec.com/assets/hero-1920-0_8MJrOR.webp",
+  tags: [
+    { id: 1, name: "React", path: "/assets/logos/react.svg" },
+    {
+      id: 2,
+      name: "TanStack Router",
+      path: "https://tanstack.com/favicon-32x32.png",
+    },
+    {
+      id: 3,
+      name: "TanStack Query",
+      path: "https://tanstack.com/favicon-32x32.png",
+    },
+    { id: 4, name: "Tailwind CSS", path: "/assets/logos/tailwindcss.svg" },
+    { id: 5, name: "Vite", path: "/assets/logos/vitejs.svg" },
+  ],
+},
 ];
 
 export const mySocials = [
